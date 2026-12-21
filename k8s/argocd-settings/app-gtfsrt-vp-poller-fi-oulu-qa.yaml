@@ -1,0 +1,20 @@
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: gtfsrt-vp-poller-fi-oulu-qa
+  namespace: argocd
+  labels:
+    environment: staging
+    name: gtfsrt-vp-poller-fi-oulu
+spec:
+  project: waltti
+  source:
+    repoURL: https://github.com/tvv-lippu-ja-maksujarjestelma-oy/waltti-apc-deployment.git
+    path: manifests/gtfsrt-vp-poller/oulu/overlays/staging
+  destination:
+    server: https://34.159.35.141
+    namespace: staging
+  syncPolicy:
+    automated:
+      prune: true
+      selfHeal: true
