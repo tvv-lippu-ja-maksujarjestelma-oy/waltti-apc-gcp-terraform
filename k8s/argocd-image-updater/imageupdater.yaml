@@ -66,6 +66,19 @@ spec:
           writeBackTarget: kustomization
           pullRequest:
             github: {}
+    - namePattern: gtfsrt-vp-poller-fi-oulu-dev
+      useAnnotations: false
+      commonUpdateSettings:
+        updateStrategy: digest
+      images:
+        - alias: http-pulsar-poller
+          imageName: tvvlmj/http-pulsar-poller:edge
+      writeBackConfig:
+        method: git:secret:argocd/github-app-image-updater
+        gitConfig:
+          writeBackTarget: kustomization
+          pullRequest:
+            github: {}
     - namePattern: journey-matcher-dev
       useAnnotations: false
       commonUpdateSettings:
@@ -186,6 +199,19 @@ spec:
           writeBackTarget: kustomization
           pullRequest:
             github: {}
+    - namePattern: vehicle-position-splitter-oulu-dev
+      useAnnotations: false
+      commonUpdateSettings:
+        updateStrategy: digest
+      images:
+        - alias: waltti-apc-vehicle-position-splitter
+          imageName: tvvlmj/waltti-apc-vehicle-position-splitter:edge
+      writeBackConfig:
+        method: git:secret:argocd/github-app-image-updater
+        gitConfig:
+          writeBackTarget: kustomization
+          pullRequest:
+            github: {}
     - namePattern: vehicle-registry-poller-fi-jyvaskyla-dev
       useAnnotations: false
       commonUpdateSettings:
@@ -213,6 +239,19 @@ spec:
           pullRequest:
             github: {}
     - namePattern: vehicle-registry-poller-fi-lahti-dev
+      useAnnotations: false
+      commonUpdateSettings:
+        updateStrategy: digest
+      images:
+        - alias: http-pulsar-poller
+          imageName: tvvlmj/http-pulsar-poller:edge
+      writeBackConfig:
+        method: git:secret:argocd/github-app-image-updater
+        gitConfig:
+          writeBackTarget: kustomization
+          pullRequest:
+            github: {}
+    - namePattern: vehicle-registry-poller-fi-oulu-dev
       useAnnotations: false
       commonUpdateSettings:
         updateStrategy: digest

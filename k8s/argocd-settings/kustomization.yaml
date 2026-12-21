@@ -16,6 +16,7 @@ resources:
   - app-gtfsrt-vp-poller-fi-kuopio-prod.yaml
   - app-gtfsrt-vp-poller-fi-kuopio-qa.yaml
   - app-gtfsrt-vp-poller-fi-lahti-dev.yaml
+  - app-gtfsrt-vp-poller-fi-oulu-dev.yaml
   - app-gtfsrt-vp-poller-fi-lahti-prod.yaml
   - app-gtfsrt-vp-poller-fi-lahti-qa.yaml
   - app-journey-matcher-dev.yaml
@@ -45,6 +46,7 @@ resources:
   - app-vehicle-position-splitter-kuopio-prod.yaml
   - app-vehicle-position-splitter-kuopio-qa.yaml
   - app-vehicle-position-splitter-lahti-dev.yaml
+  - app-vehicle-position-splitter-oulu-dev.yaml
   - app-vehicle-position-splitter-lahti-prod.yaml
   - app-vehicle-position-splitter-lahti-qa.yaml
   - app-vehicle-registry-poller-fi-jyvaskyla-prod.yaml
@@ -54,6 +56,7 @@ resources:
   - app-vehicle-registry-poller-fi-kuopio-prod.yaml
   - app-vehicle-registry-poller-fi-kuopio-qa.yaml
   - app-vehicle-registry-poller-fi-lahti-dev.yaml
+  - app-vehicle-registry-poller-fi-oulu-dev.yaml
   - app-vehicle-registry-poller-fi-lahti-prod.yaml
   - app-vehicle-registry-poller-fi-lahti-qa.yaml
   - project-waltti.yaml
