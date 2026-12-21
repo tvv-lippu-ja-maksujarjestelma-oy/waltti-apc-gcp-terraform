@@ -40,6 +40,16 @@ module "gtfsrt_vp_poller_lahti" {
   project_id      = var.project_id
 }
 
+module "gtfsrt_vp_poller_oulu" {
+  source          = "../../modules/monitor-service"
+  service_id      = "gtfsrt-vp-poller-oulu"
+  controller_name = "gtfsrt-vp-poller-fi-oulu"
+  cluster_name    = "prototype"
+  environment     = "dev"
+  region          = var.region
+  project_id      = var.project_id
+}
+
 module "journey_matcher" {
   source          = "../../modules/monitor-service"
   service_id      = "journey-matcher"
@@ -64,6 +74,16 @@ module "vehicle_position_splitter_lahti" {
   source          = "../../modules/monitor-service"
   service_id      = "vehicle-position-splitter-lahti"
   controller_name = "vehicle-position-splitter-fi-lahti"
+  cluster_name    = "prototype"
+  environment     = "dev"
+  region          = var.region
+  project_id      = var.project_id
+}
+
+module "vehicle_position_splitter_oulu" {
+  source          = "../../modules/monitor-service"
+  service_id      = "vehicle-position-splitter-oulu"
+  controller_name = "vehicle-position-splitter-fi-oulu"
   cluster_name    = "prototype"
   environment     = "dev"
   region          = var.region
@@ -124,6 +144,16 @@ module "vehicle_registry_monitor_lahti" {
   source          = "../../modules/monitor-service"
   service_id      = "vehicle-registry-lahti"
   controller_name = "vehicle-registry-poller-fi-lahti"
+  cluster_name    = "prototype"
+  environment     = "dev"
+  region          = var.region
+  project_id      = var.project_id
+}
+
+module "vehicle_registry_monitor_oulu" {
+  source          = "../../modules/monitor-service"
+  service_id      = "vehicle-registry-oulu"
+  controller_name = "vehicle-registry-poller-fi-oulu"
   cluster_name    = "prototype"
   environment     = "dev"
   region          = var.region
