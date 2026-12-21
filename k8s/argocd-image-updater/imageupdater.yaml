@@ -105,6 +105,32 @@ spec:
           writeBackTarget: kustomization
           pullRequest:
             github: {}
+    - namePattern: mqtt-mqtt-duplicator-prod-to-dev-dev
+      useAnnotations: false
+      commonUpdateSettings:
+        updateStrategy: digest
+      images:
+        - alias: waltti-apc-mqtt-mqtt-duplicator
+          imageName: tvvlmj/waltti-apc-mqtt-mqtt-duplicator:edge
+      writeBackConfig:
+        method: git:secret:argocd/github-app-image-updater
+        gitConfig:
+          writeBackTarget: kustomization
+          pullRequest:
+            github: {}
+    - namePattern: mqtt-mqtt-duplicator-prod-to-staging-dev
+      useAnnotations: false
+      commonUpdateSettings:
+        updateStrategy: digest
+      images:
+        - alias: waltti-apc-mqtt-mqtt-duplicator
+          imageName: tvvlmj/waltti-apc-mqtt-mqtt-duplicator:edge
+      writeBackConfig:
+        method: git:secret:argocd/github-app-image-updater
+        gitConfig:
+          writeBackTarget: kustomization
+          pullRequest:
+            github: {}
     - namePattern: mqtt-pulsar-forwarder-dev
       useAnnotations: false
       commonUpdateSettings:
